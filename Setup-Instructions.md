@@ -63,6 +63,8 @@ The RPi will need a few moments to boot up
 
 This will expose the local server (once it's running) to the web so the phone controllers can access it
 
+Note: you'll need to [sign up for your own account](https://dashboard.ngrok.com/signup) and provide your own [auth token](https://ngrok.com/docs#getting-started-authtoken)
+
 ## 17. On the RPi, open a new terminal tab and navigate to the repo
 
 `cd /home/pi/marblemaze`
