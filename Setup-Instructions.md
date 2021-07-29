@@ -113,7 +113,7 @@ Click the join button, and you will be prompted to allow access to Motion and Or
 
 ## 22. Calibrate webserver for phones
 
-Kill the webserver with ctrl+c and re-enter the resting y-axis values in the startup command
+Kill the webserver with ctrl+c and re-enter the resting y-axis values coming from the webpage on each phone in the startup command
 
 For example, if the resting value for PLAYER_ONE is -3.5 and -3.0 for PLAYER_TWO, restart the server with the following command:
 
@@ -126,3 +126,5 @@ For example, if the resting value for PLAYER_ONE is -3.5 and -3.0 for PLAYER_TWO
 ## 25. Play!
 
 Once all players' phones have joined you'll see a prompt on the command line `Ready to start? (y/n)`. Type `y` and hit Enter to start moving the game board with your phones!
+
+To reset the game with new y-axis calibration points, repeat steps 21-25
