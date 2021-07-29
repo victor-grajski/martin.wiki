@@ -7,7 +7,7 @@ Slot 1 on the servo driver corresponds to x-axis (left-right) motor, Slot 2 corr
 
 Connect the wires such that the black wire from the servo driver connects to the brown wire from the motor
 
-![servo driver connection](https://drive.google.com/file/d/1fW34WxobOHYw95jKsNdnCB5t0-ThaT26/view?usp=sharing)
+![asdf](https://flic.kr/p/2me6CfG)
 
 ## Powering up
 ### Password
