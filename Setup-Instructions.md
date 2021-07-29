@@ -75,9 +75,15 @@ There are a number of ways to customize the gameplay. You can start the game wit
 
 `node server.js /dev/ttyUSB0 NUM_PLAYERS PLAYER_ONE PLAYER_TWO`
 
+`server.js` is the name of the webserver file
+
+`/dev/ttyUSB0` is the name of the serial port the game uses
+
 NUM_PLAYERS must be an int (either 1 or 2)
 
-PLAYER_ONE and PLAYER_TWO must be floats between `-10.0` and `10.0`
+PLAYER_ONE and PLAYER_TWO must be floats between `-10.0` and `10.0`. You can set these to the resting points of each phone on its seat to calibrate the y-axis. More on this below.
+
+PLAYER_ONE corresponds to the left front-facing seat and PLAYER_TWO corresponds to the right front-facing seat. The order matters!
 
 For example, if playing with one player, enter the following: 
 
@@ -87,13 +93,36 @@ If playing with two players, enter the following:
 
 `node server.js /dev/ttyUSB0 2 0.0 0.0`
 
-## Powering up
-### Password
-### Wi-Fi
+## 19. Connect phones to exposed local webserver
 
-## Calibrating Phones
+Once ngrok and the local webserver are running, navigate the 1 or 2 phones you will be playing with to the URL ngrok generates
 
-## Running MarbleMaze
-### ngrok
-### Mobile Web
-### CLI
+Note: the phones must be iOS for the purposes of this prototype in order to access the accelerometer data
+
+Note: you must connect to the https URL in order to be able to access the accelerometer data!
+
+Note: make sure to set the display auto-lock to Never so the display won't turn off during the game and stop sending its accelerometer data
+
+Note: lock the portrait orientation on the display to keep the x and y values consistent
+
+## 20. On each phone, join the game
+
+Click the join button, and you will be prompted to allow access to Motion and Orientation
+
+## 21. On each phone, note the resting y-axis value
+
+## 22. Calibrate webserver for phones
+
+Kill the webserver with ctrl+c and re-enter the resting y-axis values in the startup command
+
+For example, if the resting value for PLAYER_ONE is -3.5 and -3.0 for PLAYER_TWO, restart the server with the following command:
+
+`node server.js /dev/ttyUSB0 2 -3.5 -3.0`
+
+## 23. Refresh and re-join the game on each phone
+
+## 24. Tuck each phone into its pillow
+
+## 25. Play!
+
+Once all players' phones have joined you'll see a prompt on the command line `Ready to start? (y/n)`. Type `y` and hit Enter to start moving the game board with your phones!
