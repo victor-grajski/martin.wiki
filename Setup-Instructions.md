@@ -55,7 +55,37 @@ The RPi will need a few moments to boot up
 
 ## 14. Turn the keyboard/trackpad power on
 
-## 15.
+## 15. Turn your phone's mobile hotspot on and connect the RPi to it
+
+## 16. On the RPi, open a terminal window and start the ngrok server
+
+`ngrok http 3000`
+
+This will expose the local server (once it's running) to the web so the phone controllers can access it
+
+## 17. On the RPi, open a new terminal tab and navigate to the repo
+
+`cd /home/pi/marblemaze`
+
+If prompted for a password, enter 'raspberry' (I can't spell raspberry correctly)
+
+## 18. Start the webserver
+
+There are a number of ways to customize the gameplay. You can start the game with 1 or 2 players, and you can calibrate the y-axis set point to each player's phone. Thus the usage is as follows:
+
+`node server.js /dev/ttyUSB0 NUM_PLAYERS PLAYER_ONE PLAYER_TWO`
+
+NUM_PLAYERS must be an int (either 1 or 2)
+
+PLAYER_ONE and PLAYER_TWO must be floats between `-10.0` and `10.0`
+
+For example, if playing with one player, enter the following: 
+
+`node server.js /dev/ttyUSB0 1 0.0 0.0`
+
+If playing with two players, enter the following:
+
+`node server.js /dev/ttyUSB0 2 0.0 0.0`
 
 ## Powering up
 ### Password
