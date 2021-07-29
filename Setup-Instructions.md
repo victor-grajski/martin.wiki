@@ -128,3 +128,5 @@ For example, if the resting value for PLAYER_ONE is -3.5 and -3.0 for PLAYER_TWO
 Once all players' phones have joined you'll see a prompt on the command line `Ready to start? (y/n)`. Type `y` and hit Enter to start moving the game board with your phones!
 
 To reset the game with new y-axis calibration points, repeat steps 21-25
+
+You can place the whole enclosure + GoalZero in a car and unplug the monitor once everything is calibrated and running!
