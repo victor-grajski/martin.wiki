@@ -25,11 +25,19 @@ Using the Raspberry Pi power supply, plug the USB-C end into the Raspberry Pi us
 
 When connected, the Raspberry Pi plugs should look like the image below:
 
+![rpi plugs](https://live.staticflickr.com/65535/51344964435_d4401a0822_b.jpg)
+
 ## 6. Place hardware in the "garage" at the front of the computing enclosure
 
 Make sure not to place any heavy items on top of the breadboard or the servo driver
 
+![enclosure garage](https://live.staticflickr.com/65535/51343940576_f550858970_b.jpg)
+
 ## 7. Arrange wires above the garage lip so they move freely along the side gaps
+
+![garage wires left](https://live.staticflickr.com/65535/51344170963_33c184274a_b.jpg)
+
+![garage wires right](https://live.staticflickr.com/65535/51344689409_6a70dfc377_b.jpg)
 
 ## 8. Dock computing enclosure onto main housing
 
@@ -42,6 +50,8 @@ Be sure to double check the wires can move freely up and down the gap
 ## 10. Turn on the Goal Zero USB plug and plug the monitor USB power cable into it
 
 The Goal Zero should look like the image below:
+
+![goal zero](https://live.staticflickr.com/65535/51343227947_7cd820dea5_b.jpg)
 
 ## 11. Plug the HDMI cable into the monitor
 
